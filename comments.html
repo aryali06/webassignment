@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments</title>
+    <link rel="stylesheet" href="websystems.css">
+</head>
+<body>
+    <header>
+        <h1>Comments Page</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="past.html">Past</a>
+            <a href="future.html">Future</a>
+            <a href="comments.html">Comments</a> 
+        </nav>
+    </header>
+    <main>        
+        <section>
+            <h2>Overall Structure of the Website</h2>
+            <p>The structure is:</p>
+            <ul>
+                <li><strong>Home:</strong> Provides an introduction to the website and links to other pages.</li>
+                <li><strong>Past:</strong> Shares insights about past experiences.</li>
+                <li><strong>Future:</strong> Outlines future aspirations and plans.</li>
+                <li><strong>Comments:</strong> Discusses the structure, design, and functionality of the website.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Internal Structure of Each Web Page</h2>
+            <p>Each page follows a consistent structure with a header, main content area, and footer. The header contains a navigation menu, the main content area varies depending on the page's purpose, and the footer provides copyright information.</p>
+        </section>
+
+        <section>
+            <h2>Styles Used</h2>
+            <table class="styles-table">
+                <thead>
+                    <tr>
+                        <th>Selector</th>
+                        <th>Type</th>
+                        <th>Function</th>
+                        <th>Usage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>body</code></td>
+                        <td>Element</td>
+                        <td>Sets base font and background</td>
+                        <td>All pages</td>
+                    </tr>
+                    <tr>
+                        <td><code>header</code></td>
+                        <td>Element</td>
+                        <td>Styles the header section</td>
+                        <td>All pages</td>
+                    </tr>
+                    <tr>
+                        <td><code>.navigation-bar</code></td>
+                        <td>Class</td>
+                        <td>Styles the navigation links</td>
+                        <td>All pages</td>
+                    </tr>
+                    <tr>
+                        <td><code>#about-me</code></td>
+                        <td>ID</td>
+                        <td>Special styling for bio section - makes the bio section a darker colour and more distinguishable</td>
+                        <td>index.html</td>
+                    </tr>
+                    <tr>
+                        <td><code>.img-left</code> or <code>.img-right</code></td>
+                        <td>Class</td>
+                        <td>Floats images to the left or right of text content</td>
+                        <td>Various pages</td>
+                    </tr>
+                    <tr>
+                        <td><code>.highlight</code></td>
+                        <td>Class</td>
+                        <td>Emphasises text such as mine and my cat's name.</td>
+                        <td>index.html</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Graphic Design Aspects</h2>
+            <h3>Colour Scheme</h3>
+            <ul>
+                <li>Background: <code>#fff0f5</code> - a light blush colour for the background.</li>
+                <li>Text: <code>#333</code> - a dark grey (or gray) colour to stand out as the main content without seeming borderline black (adds a subtle softness to it).</li>
+                <li>Headers: <code>#ffb6c1</code> - a light, peachy pink that stands out against its background to establish itself as the header of the page with its navigation bar, and happens to be a colour I personally like.</li>
+                <li>Headings 1, 2 and 3: <code>#db7093</code> - a darker pink that stands out as an accent colour in the sectioned text boxes.</li>
+            </ul>
+
+            <h3>Layout Principles</h3>
+            <ul>
+                <li>Consistent 1.5rem margins around sections</li>
+                <li>800px max-width for main content</li>
+                <li>Card-based design with subtle shadows (inspired by Google Forms)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Use of <code>alt</code> Tags for Accessibility</h2>
+            <p>All images on the website include descriptive <code>alt</code> attributes to improve accessibility. This ensures that users with screen readers or those who have disabled images can still understand the content.</p>
+            <ul>
+                <li><code>&lt;img src="images/currentme.png" alt="An image of myself"&gt;</code></li>
+                <li><code>&lt;img src="images/ammu.png" alt="An image of my cat"&gt;</code></li>
+            </ul>
+            <p>When CSS is disabled:</p>
+            <ul>
+                <li>All content remains accessible and readable</li>
+                <li>Navigation links maintain functionality</li>
+                <li>Semantic HTML ensures proper document structure</li>
+                <li>Images remain visible with alt text as fallback</li>
+                <li>Default browser styles maintain basic readability</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Arya's Website</p>
+    </footer>
+</body>
+</html>
